@@ -1,0 +1,6 @@
+# compiled files
+analyzer
+*.o
+
+# macOS
+.DS_Store
